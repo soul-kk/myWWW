@@ -1,7 +1,7 @@
 ---
 title: SSE协议
 date: '2025-10-07'
-category: 技术
+category: work
 draft: false
 ---
 > 前端向服务器发起一次请求，服务器多次向前端返回响应直到结束

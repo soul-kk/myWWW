@@ -1,7 +1,7 @@
 ---
 title: 26年末找实习有感
 date: '2026-12-02'
-category: 技术
+category: work
 draft: false
 ---
 11月在找前端/全栈实习，持续了大概一个半月吧，战况：

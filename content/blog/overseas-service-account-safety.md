@@ -1,7 +1,7 @@
 ---
 title: 海外服务防止封号注意项
 date: '2026-07-29'
-category: 其他
+category: others
 draft: false
 ---
 我的个人准则：与IP相关的为日本，与使用习惯相关的为英文

@@ -1,7 +1,7 @@
 ---
 title: "《一一》观后感"
 date: "2025-08-13"
-category: "生活"
+category: "life"
 draft: false
 ---
 

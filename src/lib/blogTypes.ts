@@ -1,4 +1,4 @@
-export const BLOG_CATEGORIES = ["技术", "生活", "其他"] as const;
+export const BLOG_CATEGORIES = ["work", "life", "others"] as const;
 
 export type BlogCategory = (typeof BLOG_CATEGORIES)[number];
 

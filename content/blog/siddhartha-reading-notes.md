@@ -1,7 +1,7 @@
 ---
 title: "《悉达多》读书笔记"
 date: "2025-12-25"
-category: "生活"
+category: "life"
 draft: false
 ---
 

@@ -1,7 +1,7 @@
 ---
 title: "AI应用开发认识框架"
 date: "2025-10-24"
-category: "技术"
+category: "work"
 draft: false
 ---
 

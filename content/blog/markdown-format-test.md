@@ -1,7 +1,7 @@
 ---
 title: Markdown 格式测试（草稿）
 date: "2021-08-09"
-category: 其他
+category: others
 draft: true
 ---
 
@@ -88,7 +88,7 @@ JavaScript：
 
 ```js
 const posts = ["技术", "生活", "其他"];
-const visiblePosts = posts.filter(category => category !== "其他");
+const visiblePosts = posts.filter(category => category !== "others");
 
 console.log(visiblePosts);
 ```
@@ -144,7 +144,7 @@ The renderer decides how it looks.
    ```json
    {
      "draft": true,
-     "category": "技术"
+     "category": "work"
    }
    ```
 

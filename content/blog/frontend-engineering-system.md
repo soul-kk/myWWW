@@ -1,7 +1,7 @@
 ---
 title: "前端工程化体系"
 date: "2025-08-05"
-category: "技术"
+category: "work"
 draft: false
 ---
 

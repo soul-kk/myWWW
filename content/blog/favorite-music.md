@@ -1,7 +1,7 @@
 ---
 title: 我喜爱的music
 date: '2026-07-29'
-category: 生活
+category: life
 draft: false
 ---
 - Free Bird - Lynyrd Skynyrd

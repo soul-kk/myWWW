@@ -1,7 +1,7 @@
 ---
 title: Pi Agent使用分享
 date: '2026-09-21'
-category: 技术
+category: work
 draft: false
 ---
 ## Pi

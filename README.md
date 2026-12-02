@@ -34,7 +34,7 @@ https://soul-kk.top
 | ----------- | ------------------------------------------------------------------------------ | ------------------------------------------------------------------- |
 | 首页        | `/`                                                                            | 聚合 Blogs、Work 与 Life；由数据配置驱动条目与悬停 Scene。          |
 | 关于        | `/about/`                                                                      | 个人介绍、技术栈、兴趣与站外联系方式。                              |
-| 博客列表    | `/blog/`                                                                       | 按“技术、生活、其他”筛选 Git 管理的 Markdown 文章。                 |
+| 博客列表    | `/blog/`                                                                       | 按 `work`、`life`、`others` 筛选 Git 管理的 Markdown 文章。                 |
 | 博客详情    | `/blog/[slug]/`                                                                | 构建时生成的文章页面，支持 GFM、代码高亮、Obsidian Callout 与图片。 |
 | Work 项目页 | `/frameSpace/`、`/photoAgent/`、`/reserveScript/`、`/omnifood/`、`/wildOasis/` | 展示个人完成或参与的 Web 项目、设计思路与相关链接。                 |
 | Life 记录页 | `/badminton/`、`/cycling/`、`/photography/`、`/musicMovies/`                   | 羽毛球、骑行、摄影、音乐与电影等个人兴趣内容。                      |

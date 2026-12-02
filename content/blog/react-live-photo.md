@@ -1,7 +1,7 @@
 ---
 title: "React + live photo实况"
 date: "2026-08-09"
-category: "技术"
+category: "work"
 draft: false
 ---
 

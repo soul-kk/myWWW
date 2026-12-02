@@ -5,7 +5,7 @@ import { access, copyFile, mkdir, readFile, stat, writeFile } from "node:fs/prom
 import path from "node:path";
 import matter from "gray-matter";
 
-const BLOG_CATEGORIES = ["技术", "生活", "其他"];
+const BLOG_CATEGORIES = ["work", "life", "others"];
 const IMAGE_EXTENSIONS = new Set([
   ".avif",
   ".gif",
@@ -23,12 +23,12 @@ function printHelp() {
 
   npm run blog:import -- <Markdown 路径> \\
     --slug react-live-photo \\
-    --category 技术 \\
+    --category work \\
     --date 2026-08-09
 
 参数：
   --slug <slug>         URL 名称，只能使用小写英文、数字和连字符
-  --category <分类>     技术、生活或其他
+  --category <分类>     work、life 或 others
   --date <日期>         发布时间，格式为 YYYY-MM-DD
   --title <标题>        可选，默认读取 frontmatter 或文件名
   --publish             直接发布；默认以 draft: true 导入
